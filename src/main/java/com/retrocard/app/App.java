@@ -1,4 +1,4 @@
-package com.retrocard;
+package com.retrocard.app;
 
 /**
  * Hello world!
