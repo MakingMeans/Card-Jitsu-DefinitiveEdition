@@ -1,5 +1,7 @@
 package com.retrocard.model;
 
-public class BattleResult {
-    
+public enum BattleResult {
+    PLAYER_ONE,
+    PLAYER_TWO,
+    DRAW
 }

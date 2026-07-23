@@ -1,5 +1,10 @@
 package com.retrocard.model;
 
-public class CardColor {
-    
+public enum CardColor {
+    BLUE,
+    GREEN,
+    ORANGE,
+    PURPLE,
+    RED,
+    YELLOW
 }
