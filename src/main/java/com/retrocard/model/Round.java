@@ -1,5 +1,7 @@
 package com.retrocard.model;
 
+import com.retrocard.model.enums.BattleResult;
+
 public class Round {
     private Card player_one_card;
     private Card player_two_card;

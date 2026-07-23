@@ -1,19 +1,22 @@
 package com.retrocard.model;
 
+import com.retrocard.model.enums.CardColor;
+import com.retrocard.model.enums.CardElement;
+
 public class Card {
     private int id;
-    private Element element;
+    private CardElement element;
     private CardColor color;
     private int value;
-    private String imagePath;
+    private String image_path;
     private boolean is_unlocked;
 
-    public Card(int id, Element element, CardColor color, int value, String imagePath, boolean is_unlocked) {
+    public Card(int id, CardElement element, CardColor color, int value, String image_path, boolean is_unlocked) {
         this.id = id;
         this.element = element;
         this.color = color;
         this.value = value;
-        this.imagePath = imagePath;
+        this.image_path = image_path;
         this.is_unlocked = is_unlocked;
     }
 
@@ -25,11 +28,11 @@ public class Card {
         this.id = id;
     }
 
-    public Element getElement() {
+    public CardElement getElement() {
         return element;
     }
 
-    public void setElement(Element element) {
+    public void setElement(CardElement element) {
         this.element = element;
     }
 
@@ -49,12 +52,12 @@ public class Card {
         this.value = value;
     }
 
-    public String getImagePath() {
-        return imagePath;
+    public String getImage_path() {
+        return image_path;
     }
 
-    public void setImagePath(String imagePath) {
-        this.imagePath = imagePath;
+    public void setImage_path(String image_path) {
+        this.image_path = image_path;
     }
 
     public boolean isUnlocked() {

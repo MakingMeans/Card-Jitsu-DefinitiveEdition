@@ -1,5 +1,7 @@
 package com.retrocard.model;
 
+import com.retrocard.model.enums.CosmeticType;
+
 public class Cosmetic {
     private int id;
     private String name;

@@ -1,5 +1,9 @@
 package com.retrocard.model;
 
+import com.retrocard.model.enums.BattleResult;
+import com.retrocard.model.enums.Difficulty;
+import com.retrocard.model.enums.MatchType;
+
 public class Battle {
     private Player player_one;
     private Player player_two;
